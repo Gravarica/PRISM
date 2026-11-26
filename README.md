@@ -1,6 +1,6 @@
-# dsg-testbed
+# PRISM: Profiling and Resource Instrumentation for Service Performance Modeling
 
-A testbed for measuring the performance of containerized services, alone and composed into pipelines, under
+PRISM is a testbed for measuring the performance of containerized services, alone and composed into pipelines, under
 controlled load. It records what happened to every single request, so that the data can be used to learn and
 verify performance models of services and of their compositions.
 
